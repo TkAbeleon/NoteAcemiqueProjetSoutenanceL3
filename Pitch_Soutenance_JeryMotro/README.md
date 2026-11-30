@@ -38,4 +38,4 @@ Depuis ce dossier :
 
 Le script est exécutable et utilise `latexmk` lorsqu'il est disponible. Sinon, il effectue deux passes avec `pdflatex` pour actualiser les références et la pagination.
 
-Le PDF `main.pdf` est produit localement ; les fichiers sources LaTeX restent la référence du dépôt.
+Le PDF `main.pdf` est produit localement ; les fichiers sources LaTeX restent la référence du dépôt. Tant qu'aucune fiche n'est incluse dans `fiches.tex`, le PDF contient une page indiquant comment en ajouter une.

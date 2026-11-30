@@ -55,6 +55,8 @@
 \renewcommand{\headrule}{\hbox to\headwidth{\color{JeryOrange}\leaders\hrule height \headrulewidth\hfill}}
 
 % Titres et blocs réutilisables
+\newif\ifPitchHasSlides
+
 \titleformat{\section}
   {\Large\bfseries\color{JeryGreen}}
   {}{0pt}{}
@@ -62,6 +64,7 @@
 
 % Une fiche par diapositive : le contenu doit tenir sur une page A4.
 \newenvironment{PitchSlide}[3]{%
+  \PitchHasSlidestrue
   \clearpage
   \thispagestyle{fancy}
   \begin{minipage}[t]{0.72\textwidth}
@@ -105,4 +108,15 @@
 \color{JeryInk}
 % Pas de page de couverture : la première page correspond à la diapositive 1.
 \input{fiches.tex}
+\ifPitchHasSlides\else
+  \thispagestyle{empty}
+  \begin{center}
+    \vspace*{\fill}
+    {\Large\bfseries\color{JeryGreen}Aucune fiche à compiler\par}
+    \vspace{4mm}
+    Ajoutez les fiches des diapositives dans \texttt{fiches.tex}.\\
+    Ce message disparaîtra dès qu'une fiche sera incluse.
+    \vspace*{\fill}
+  \end{center}
+\fi
 \end{document}
