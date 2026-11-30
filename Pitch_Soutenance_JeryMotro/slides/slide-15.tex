@@ -1,0 +1,13 @@
+% Diapositive 15 — Environnement de déploiement.
+\begin{PitchSlide}{15}{Déploiement}{00:15}
+
+\PitchBlock{À dire}
+JeryMotro est déployé sur une machine virtuelle Google Cloud Compute Engine, sous Debian GNU/Linux 13.
+
+Nginx reçoit les connexions HTTPS et les oriente vers les applications. Le frontend, le backend et PostgreSQL sont hébergés sur le serveur. Les services complémentaires, notamment n8n, Qdrant et les passerelles de notification, sont exécutés dans des conteneurs Docker.
+
+Certains services externes, comme Vertex AI et l'API Gmail, restent exécutés dans l'environnement cloud de Google.
+
+\PitchTransition{Je vais maintenant expliquer le rôle du modèle XGBoost dans l'estimation du risque.}
+
+\end{PitchSlide}
