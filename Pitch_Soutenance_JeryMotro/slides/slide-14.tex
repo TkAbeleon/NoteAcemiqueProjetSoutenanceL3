@@ -1,0 +1,24 @@
+% Diapositive 14 — Flux global de l'architecture JeryMotro.
+\begin{PitchSlide}{14}{Architecture globale de JeryMotro}{00:25}
+
+\PitchBlock{À dire}
+Le fonctionnement commence avec les détections satellitaires, principalement fournies par NASA FIRMS.
+
+Ces observations sont enrichies par des données environnementales et météorologiques, notamment avec Google Earth Engine et ERA5. HDBSCAN regroupe ensuite les détections proches dans l'espace et dans le temps afin de les associer à des événements de feu.
+
+Le modèle XGBoost estime un score de risque pour les anomalies thermiques. Les résultats sont enregistrés dans la base de données, puis exploités par l'interface, les statistiques et l'agent IA.
+
+Enfin, les workflows n8n coordonnent certains traitements et la diffusion des alertes par les canaux configurés.
+
+\PitchBlock{Repères}
+\begin{itemize}
+  \item Collecte : NASA FIRMS.
+  \item Enrichissement : Google Earth Engine et ERA5.
+  \item Regroupement : HDBSCAN.
+  \item Estimation du risque : XGBoost.
+  \item Exploitation : base de données, interface, agent IA et alertes.
+\end{itemize}
+
+\PitchTransition{Après l'organisation logique des composants, je montre leur environnement d'exécution.}
+
+\end{PitchSlide}
