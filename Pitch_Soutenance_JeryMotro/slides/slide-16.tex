@@ -1,0 +1,20 @@
+% Diapositive 16 — Fonctionnement de XGBoost et estimation du risque.
+\begin{PitchSlide}{16}{Estimation du risque avec XGBoost}{00:20}
+
+\PitchBlock{À dire}
+XGBoost intervient après la détection satellitaire. Il ne détecte pas directement les feux : il estime le niveau de risque associé à une anomalie thermique.
+
+Le modèle utilise huit variables : la puissance radiative FRP, la température, l'humidité, le vent, le niveau de confiance, la pente, le NDVI et la brillance thermique.
+
+Il combine plusieurs arbres de décision construits successivement. Chaque nouvel arbre apporte une correction à l'estimation précédente. Le principe affiché peut se résumer ainsi :
+
+\[
+\text{Score final} =
+\text{Score initial} + \text{Corrections des arbres}
+\]
+
+Le résultat est le \texttt{risk\_score}, qui aide à apprécier et à prioriser les situations.
+
+\PitchTransition{Je passe maintenant à la démonstration de la plateforme.}
+
+\end{PitchSlide}
