@@ -1,0 +1,15 @@
+% Diapositive 13 — Modules de l'architecture applicative.
+\begin{PitchSlide}{13}{Architecture applicative}{00:15}
+
+\PitchBlock{À dire}
+L'architecture est organisée en plusieurs blocs complémentaires.
+
+Le \textbf{frontend}, développé avec React, fournit l'interface utilisée par les personnes qui consultent la plateforme.
+
+Le \textbf{backend}, développé avec FastAPI et relié à PostgreSQL, gère les requêtes, les traitements métier et les données.
+
+Des services séparés complètent cet ensemble : le microservice de Machine Learning, Qdrant pour les données vectorielles, ainsi que WAHA et HTTPSMS pour les notifications. L'agent IA et n8n interviennent respectivement dans l'assistance conversationnelle et l'automatisation de certains workflows.
+
+\PitchTransition{Voyons maintenant comment les données circulent entre ces différents composants.}
+
+\end{PitchSlide}
