@@ -23,3 +23,24 @@ copilot
 *.virtual_documents*
 *.ipynb_checkpoints*
 *codex*
+
+# Fichiers temporaires générés par LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+
+# PDF compilé localement pour le pitch (les PDF de référence restent suivis)
+/Pitch_Soutenance_JeryMotro/main.pdf
