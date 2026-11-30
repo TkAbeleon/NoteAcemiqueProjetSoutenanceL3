@@ -1,0 +1,108 @@
+% !TeX program = pdflatex
+\documentclass[12pt,a4paper]{article}
+
+% Encodage et typographie
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% Police sans empattement pour une lecture rapide sur papier
+\renewcommand{\familydefault}{\sfdefault}
+
+% Page et paragraphes
+\usepackage[a4paper,top=17mm,bottom=18mm,left=19mm,right=19mm,headheight=15pt,headsep=7mm,footskip=10mm]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+% Palette sobre inspirée de JeryMotro
+\definecolor{JeryOrange}{HTML}{E85A19}
+\definecolor{JeryGreen}{HTML}{145B48}
+\definecolor{JeryInk}{HTML}{242424}
+\definecolor{JeryMuted}{HTML}{626262}
+\definecolor{JeryPale}{HTML}{F5F1E9}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=JeryGreen,
+  urlcolor=JeryGreen,
+  pdftitle={Fiches papier du pitch — JeryMotro},
+  pdfauthor={Support de soutenance JeryMotro}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setstretch{1.16}
+\setlist[itemize]{leftmargin=1.4em,itemsep=3pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=4pt,topsep=4pt}
+\raggedbottom
+
+% En-tête et pagination automatique
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{JeryGreen}{JERYMOTRO — PITCH DE SOUTENANCE}}
+\fancyhead[R]{\small\textcolor{JeryMuted}{Support papier}}
+\fancyfoot[L]{\small\textcolor{JeryMuted}{Une fiche par diapositive}}
+\fancyfoot[R]{\small\textcolor{JeryGreen}{Page \thepage\ sur \pageref{LastPage}}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{JeryOrange}\leaders\hrule height \headrulewidth\hfill}}
+
+% Titres et blocs réutilisables
+\titleformat{\section}
+  {\Large\bfseries\color{JeryGreen}}
+  {}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Une fiche par diapositive : le contenu doit tenir sur une page A4.
+\newenvironment{PitchSlide}[3]{%
+  \clearpage
+  \thispagestyle{fancy}
+  \begin{minipage}[t]{0.72\textwidth}
+    {\small\bfseries\color{JeryOrange} DIAPOSITIVE #1}\par
+    \vspace{2mm}
+    {\fontsize{22}{27}\selectfont\bfseries\color{JeryInk} #2}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.23\textwidth}
+    \raggedleft
+    \vspace{1mm}
+    {\small\bfseries\color{JeryGreen} DURÉE}\par
+    {\large\bfseries\color{JeryOrange} #3}
+  \end{minipage}
+  \par\vspace{4mm}
+  {\color{JeryOrange}\rule{\textwidth}{1pt}}\par
+  \vspace{4mm}
+  \setstretch{1.2}
+}{%
+  \par\vfill
+}
+
+\newcommand{\PitchBlock}[1]{\section*{#1}}
+\newcommand{\PitchCue}[2]{%
+  \par\textbf{\color{JeryGreen}#1}\enspace #2\par
+}
+\newcommand{\PitchTransition}[1]{%
+  \vspace{4mm}
+  \noindent\colorbox{JeryPale}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \textbf{\color{JeryOrange}TRANSITION}\par
+      \color{JeryInk}#1
+    }%
+  }\par
+}
+\newcommand{\PitchWarning}[1]{%
+  \vspace{3mm}
+  \noindent\textbf{\color{JeryOrange}POINT DE VIGILANCE :}\enspace #1\par
+}
+
+\begin{document}
+\color{JeryInk}
+% Pas de page de couverture : la première page correspond à la diapositive 1.
+\input{fiches.tex}
+\end{document}
