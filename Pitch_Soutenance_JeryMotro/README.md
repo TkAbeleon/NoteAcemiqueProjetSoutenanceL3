@@ -33,9 +33,9 @@ Ce dossier contient les fiches imprimables servant de support papier pendant la 
 Depuis ce dossier :
 
 ```bash
-bash build.sh
+./build.sh
 ```
 
-Le script utilise `latexmk` lorsqu'il est disponible. Sinon, il effectue deux passes avec `pdflatex` pour actualiser les références et la pagination.
+Le script est exécutable et utilise `latexmk` lorsqu'il est disponible. Sinon, il effectue deux passes avec `pdflatex` pour actualiser les références et la pagination.
 
 Le PDF `main.pdf` est produit localement ; les fichiers sources LaTeX restent la référence du dépôt.
