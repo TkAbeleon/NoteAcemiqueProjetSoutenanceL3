@@ -4,12 +4,12 @@ Ce dossier contient les fiches imprimables servant de support papier pendant la 
 
 ## Organisation
 
-- \`main.tex\` : document maître des fiches du pitch.
-- \`fiches.tex\` : liste des fiches à inclure, dans l'ordre des diapositives.
-- \`modele-fiche.tex\` : modèle à reprendre pour chaque nouvelle diapositive.
-- \`slides/\` : une fiche LaTeX indépendante par diapositive (\`slide-01.tex\`, \`slide-02.tex\`, etc.).
-- \`errata.tex\` : errata compact du mémoire, prévu pour tenir sur une page A4.
-- \`build.sh\` : script de compilation du pitch et de l'errata.
+- `main.tex` : document maître des fiches du pitch.
+- `fiches.tex` : liste des fiches à inclure, dans l'ordre des diapositives.
+- `modele-fiche.tex` : modèle à reprendre pour chaque nouvelle diapositive.
+- `slides/` : une fiche LaTeX indépendante par diapositive (`slide-01.tex`, `slide-02.tex`, etc.).
+- `errata.tex` : errata compact du mémoire, prévu pour tenir sur une page A4.
+- `build.sh` : script de compilation du pitch et de l'errata.
 
 ## Règles de rédaction
 
@@ -18,7 +18,7 @@ Ce dossier contient les fiches imprimables servant de support papier pendant la 
 3. Les notes ne doivent pas être une transcription dense à lire mot à mot.
 4. Les points techniques, chiffres, noms et transitions importants doivent rester visibles.
 5. La durée indicative de chaque intervention est affichée.
-6. Les nouvelles fiches sont ajoutées à \`fiches.tex\` dans l'ordre de présentation.
+6. Les nouvelles fiches sont ajoutées à `fiches.tex` dans l'ordre de présentation.
 
 ## Mise en page du pitch
 
@@ -34,7 +34,7 @@ Ce dossier contient les fiches imprimables servant de support papier pendant la 
 
 Depuis ce dossier, utiliser la commande correspondant au document souhaité :
 
-\`\`\`bash
+```bash
 # Compiler les fiches du pitch (comportement par défaut)
 ./build.sh
 # ou explicitement
@@ -48,13 +48,13 @@ Depuis ce dossier, utiliser la commande correspondant au document souhaité :
 
 # Supprimer les PDF générés et les fichiers temporaires
 ./build.sh clean
-\`\`\`
+```
 
-Le script utilise \`latexmk\` lorsqu'il est disponible. Sinon, il effectue deux passes avec \`pdflatex\` pour actualiser les références et la pagination.
+Le script utilise `latexmk` lorsqu'il est disponible. Sinon, il effectue deux passes avec `pdflatex` pour actualiser les références et la pagination.
 
 Les fichiers produits localement sont :
 
-- \`main.pdf\` : fiches papier du pitch ;
-- \`errata.pdf\` : errata du mémoire, sur une page A4.
+- `main.pdf` : fiches papier du pitch ;
+- `errata.pdf` : errata du mémoire, sur une page A4.
 
 Les fichiers PDF générés ne remplacent pas les sources LaTeX, qui restent les références du dépôt.
