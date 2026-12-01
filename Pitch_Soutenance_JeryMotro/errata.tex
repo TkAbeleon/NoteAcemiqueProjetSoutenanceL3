@@ -1,87 +1,43 @@
-% Errata du mémoire de soutenance JeryMotro
-% Compilation indépendante : pdflatex errata.tex
-\documentclass[12pt,a4paper]{article}
+% Errata du mémoire de soutenance JeryMotro — version compacte, une page A4.
+\documentclass[11pt,a4paper]{article}
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage[a4paper,margin=22mm]{geometry}
-\usepackage{tabularx}
-\usepackage{array}
-\usepackage[table]{xcolor}
-\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{setspace}
 
 \definecolor{JeryOrange}{HTML}{E85A19}
 \definecolor{JeryGreen}{HTML}{145B48}
 \definecolor{JeryInk}{HTML}{242424}
-\definecolor{JeryPale}{HTML}{F5F1E9}
 
 \renewcommand{\familydefault}{\sfdefault}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{7pt}
-\renewcommand{\arraystretch}{1.45}
-\setlength{\tabcolsep}{7pt}
-
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small\textcolor{JeryGreen}{MÉMOIRE DE SOUTENANCE — JERYMOTRO}}
-\fancyfoot[C]{\small\textcolor{JeryGreen}{Errata}}
-\renewcommand{\headrulewidth}{0.4pt}
-\renewcommand{\headrule}{\hbox to\headwidth{\color{JeryOrange}\leaders\hrule height \headrulewidth\hfill}}
+\setlength{\parskip}{8pt}
+\setstretch{1.08}
+\pagestyle{empty}
 
 \begin{document}
 \color{JeryInk}
 
-{\Large\bfseries\color{JeryGreen} ERRATA}\\[2mm]
-{\large Corrections à apporter au mémoire de soutenance}\\[3mm]
-\textcolor{JeryOrange}{\rule{\textwidth}{1.2pt}}
+{\Large\bfseries\color{JeryGreen} ERRATA}\par
+{\small Mémoire de soutenance — JeryMotro}\par
+\textcolor{JeryOrange}{\rule{\textwidth}{1pt}}
 
-Ce document signale trois corrections matérielles relevées dans la version imprimée du mémoire. Les pages et les formulations ci-dessous permettent de repérer précisément les modifications à prendre en compte.
+\textbf{Page 3 — Section 1.2.2.1}\par
+Remplacer : « Comme les alentours sont tous secs »\par
+Par : « Comme les alentours sont tout secs ».
 
-\vspace{4mm}
+\textbf{Page 10 — Avant-dernier paragraphe}\par
+Remplacer : « certaines zones du Vakinankaratra »\par
+Par : « certaines zones de ma région, le Vakinankaratra ».
 
-\small
-\begin{tabularx}{\textwidth}{
-  >{\raggedright\arraybackslash\bfseries}p{16mm}
-  >{\raggedright\arraybackslash}X
-  >{\raggedright\arraybackslash}X
-}
-\rowcolor{JeryGreen}
-\color{white} \textbf{Page} &
-\color{white} \textbf{Texte initial} &
-\color{white} \textbf{Correction à apporter}
-\\
-\hline
-3 — § 1.2.2.1
-&
-\textit{« Comme les alentours sont tous secs »}
-&
-\textit{« Comme les alentours sont tout secs »}
-\\
-\hline
-10 — avant-dernier paragraphe
-&
-\textit{« certaines zones du Vakinankaratra »}
-&
-\textit{« certaines zones de ma région, le Vakinankaratra »}
-\\
-\hline
-15 — début du chapitre 2
-&
-Première occurrence : « CHAPITRE 2 — CONCEPTION ET IMPEÉMENTATION DU SYSTÈME », immédiatement suivie d'une seconde occurrence du titre.
-&
-Supprimer la première occurrence et conserver une seule fois le titre correctement écrit : « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ».
-\\
-\hline
-\end{tabularx}
-\normalsize
+\textbf{Page 15 — Début du chapitre 2}\par
+Supprimer la première occurrence du titre mal orthographié « CHAPITRE 2 — CONCEPTION ET IMPEÉMENTATION DU SYSTÈME » et conserver une seule occurrence du titre corrigé : « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ».
 
 \vfill
-\noindent\colorbox{JeryPale}{%
-  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
-    \textbf{\color{JeryOrange}Note :} ces corrections portent sur la formulation et la présentation du document. Elles ne modifient ni les résultats ni le contenu scientifique du travail.
-  }%
-}
+{\small\color{JeryGreen}Ces corrections concernent uniquement la formulation et la présentation du mémoire.}
 
 \end{document}
