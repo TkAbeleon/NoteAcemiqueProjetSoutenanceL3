@@ -1,12 +1,12 @@
-% Errata du mémoire de soutenance JeryMotro — format tableau, une page A4.
-\documentclass[11pt,a4paper]{article}
+% Errata du mémoire de soutenance JeryMotro — tableau à quatre colonnes, une page A4.
+\documentclass[10pt,a4paper]{article}
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage{microtype}
-\usepackage[a4paper,margin=22mm]{geometry}
-\usepackage{xcolor}
+\usepackage[a4paper,margin=18mm]{geometry}
+\usepackage[table]{xcolor}
 \usepackage{tabularx}
 \usepackage{array}
 
@@ -18,16 +18,18 @@
 \renewcommand{\familydefault}{\sfdefault}
 \setlength{\parindent}{0pt}
 \pagestyle{empty}
-\renewcommand{\arraystretch}{1.55}
+\renewcommand{\arraystretch}{1.6}
+\setlength{\tabcolsep}{5pt}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 
 \begin{document}
 \color{JeryInk}
 
 \begin{center}
   {\LARGE\bfseries\color{JeryGreen} ERRATA}
-  
+
   \vspace{3pt}
   {\small Mémoire de soutenance — JeryMotro}
 \end{center}
@@ -36,23 +38,24 @@
 {\color{JeryOrange}\hrule height 1.2pt}
 \vspace{14pt}
 
-\begin{tabularx}{\textwidth}{|L{1.3cm}|L{4.1cm}|X|}
+\small
+\begin{tabularx}{\textwidth}{|L{0.9cm}|L{2.7cm}|Y|Y|}
 \hline
 \rowcolor{JeryLight}
-\textbf{Page} & \textbf{Élément} & \textbf{Correction} \\
+\textbf{Page} & \textbf{Élément} & \textbf{Texte à corriger} & \textbf{Correction} \\
 \hline
 3 & Section 1.2.2.1 &
-« Comme les alentours sont tout secs » au lieu de « tous secs ». \\
+« Comme les alentours sont tous secs » &
+« Comme les alentours sont tout secs » \\
 \hline
 10 & Avant-dernier paragraphe &
-Remplacer « certaines zones du Vakinankaratra » par « certaines zones de ma région, le Vakinankaratra ». \\
+« certaines zones du Vakinankaratra » &
+« certaines zones de ma région, le Vakinankaratra » \\
 \hline
 15 & Titre du chapitre 2 &
-Supprimer le premier titre erroné et conserver : « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ». \\
+« CHAPITRE 2 — CONCEPTION ET IMPEÉMENTATION DU SYSTÈME » &
+« CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME » \\
 \hline
 \end{tabularx}
-
-\vspace{14pt}
-{\small\color{JeryGreen}Fin de l'errata.}
 
 \end{document}
