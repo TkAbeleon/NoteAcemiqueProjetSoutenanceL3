@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-pdfs:
@@ -41,6 +41,19 @@ jobs:
           cp main.pdf dist/pitch-soutenance.pdf
           cp errata.pdf dist/errata.pdf
           ls -lh dist/
+
+      - name: Publish PDFs in repository
+        run: |
+          mkdir -p ../PDF
+          cp main.pdf ../PDF/pitch-soutenance.pdf
+          cp errata.pdf ../PDF/errata.pdf
+          git -C .. config user.name "github-actions[bot]"
+          git -C .. config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C .. add PDF/pitch-soutenance.pdf PDF/errata.pdf
+          if ! git -C .. diff --cached --quiet; then
+            git -C .. commit -m "Publish compiled soutenance PDFs [skip ci]"
+            git -C .. push
+          fi
 
       - name: Upload PDFs
         uses: actions/upload-artifact@v4
