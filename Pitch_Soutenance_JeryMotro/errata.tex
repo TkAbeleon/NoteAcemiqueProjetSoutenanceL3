@@ -1,4 +1,4 @@
-% Errata du mémoire de soutenance JeryMotro — version compacte, une page A4.
+% Errata du mémoire de soutenance JeryMotro — format tableau, une page A4.
 \documentclass[11pt,a4paper]{article}
 
 \usepackage[T1]{fontenc}
@@ -7,37 +7,52 @@
 \usepackage{microtype}
 \usepackage[a4paper,margin=22mm]{geometry}
 \usepackage{xcolor}
-\usepackage{setspace}
+\usepackage{tabularx}
+\usepackage{array}
 
 \definecolor{JeryOrange}{HTML}{E85A19}
 \definecolor{JeryGreen}{HTML}{145B48}
 \definecolor{JeryInk}{HTML}{242424}
+\definecolor{JeryLight}{HTML}{F2F5F3}
 
 \renewcommand{\familydefault}{\sfdefault}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{8pt}
-\setstretch{1.08}
 \pagestyle{empty}
+\renewcommand{\arraystretch}{1.55}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
 \begin{document}
 \color{JeryInk}
 
-{\Large\bfseries\color{JeryGreen} ERRATA}\par
-{\small Mémoire de soutenance — JeryMotro}\par
-\textcolor{JeryOrange}{\rule{\textwidth}{1pt}}
+\begin{center}
+  {\LARGE\bfseries\color{JeryGreen} ERRATA}
+  
+  \vspace{3pt}
+  {\small Mémoire de soutenance — JeryMotro}
+\end{center}
 
-\textbf{Page 3 — Section 1.2.2.1}\par
-Remplacer : « Comme les alentours sont tous secs »\par
-Par : « Comme les alentours sont tout secs ».
+\vspace{8pt}
+{\color{JeryOrange}\hrule height 1.2pt}
+\vspace{14pt}
 
-\textbf{Page 10 — Avant-dernier paragraphe}\par
-Remplacer : « certaines zones du Vakinankaratra »\par
-Par : « certaines zones de ma région, le Vakinankaratra ».
+\begin{tabularx}{\textwidth}{|L{1.3cm}|L{4.1cm}|X|}
+\hline
+\rowcolor{JeryLight}
+\textbf{Page} & \textbf{Élément} & \textbf{Correction} \\
+\hline
+3 & Section 1.2.2.1 &
+« Comme les alentours sont tout secs » au lieu de « tous secs ». \\
+\hline
+10 & Avant-dernier paragraphe &
+Remplacer « certaines zones du Vakinankaratra » par « certaines zones de ma région, le Vakinankaratra ». \\
+\hline
+15 & Titre du chapitre 2 &
+Supprimer le premier titre erroné et conserver : « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ». \\
+\hline
+\end{tabularx}
 
-\textbf{Page 15 — Début du chapitre 2}\par
-Supprimer la première occurrence du titre mal orthographié « CHAPITRE 2 — CONCEPTION ET IMPEÉMENTATION DU SYSTÈME » et conserver une seule occurrence du titre corrigé : « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ».
-
-\vfill
-{\small\color{JeryGreen}Ces corrections concernent uniquement la formulation et la présentation du mémoire.}
+\vspace{14pt}
+{\small\color{JeryGreen}Fin de l'errata.}
 
 \end{document}
