@@ -1,0 +1,51 @@
+name: Build pitch and errata PDFs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/build-pitch-pdfs.yml"
+      - "Pitch_Soutenance_JeryMotro/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-pdfs:
+    name: Compile LaTeX documents
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Pitch_Soutenance_JeryMotro
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y latexmk texlive-latex-base texlive-latex-recommended texlive-latex-extra lmodern
+
+      - name: Make build script executable
+        run: chmod +x ./build.sh
+
+      - name: Compile pitch and errata
+        run: ./build.sh all
+
+      - name: Prepare PDF delivery folder
+        run: |
+          mkdir -p dist
+          cp main.pdf dist/pitch-soutenance.pdf
+          cp errata.pdf dist/errata.pdf
+          ls -lh dist/
+
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: documents-soutenance-jerymotro
+          path: Pitch_Soutenance_JeryMotro/dist/*.pdf
+          if-no-files-found: error
+          retention-days: 30
