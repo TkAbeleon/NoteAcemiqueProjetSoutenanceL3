@@ -1,0 +1,87 @@
+% Errata du mémoire de soutenance JeryMotro
+% Compilation indépendante : pdflatex errata.tex
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+
+\definecolor{JeryOrange}{HTML}{E85A19}
+\definecolor{JeryGreen}{HTML}{145B48}
+\definecolor{JeryInk}{HTML}{242424}
+\definecolor{JeryPale}{HTML}{F5F1E9}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\renewcommand{\arraystretch}{1.45}
+\setlength{\tabcolsep}{7pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{JeryGreen}{MÉMOIRE DE SOUTENANCE — JERYMOTRO}}
+\fancyfoot[C]{\small\textcolor{JeryGreen}{Errata}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{JeryOrange}\leaders\hrule height \headrulewidth\hfill}}
+
+\begin{document}
+\color{JeryInk}
+
+{\Large\bfseries\color{JeryGreen} ERRATA}\\[2mm]
+{\large Corrections à apporter au mémoire de soutenance}\\[3mm]
+\textcolor{JeryOrange}{\rule{\textwidth}{1.2pt}}
+
+Ce document signale trois corrections matérielles relevées dans la version imprimée du mémoire. Les pages et les formulations ci-dessous permettent de repérer précisément les modifications à prendre en compte.
+
+\vspace{4mm}
+
+\small
+\begin{tabularx}{\textwidth}{
+  >{\raggedright\arraybackslash\bfseries}p{16mm}
+  >{\raggedright\arraybackslash}X
+  >{\raggedright\arraybackslash}X
+}
+\rowcolor{JeryGreen}
+\color{white} \textbf{Page} &
+\color{white} \textbf{Texte initial} &
+\color{white} \textbf{Correction à apporter}
+\\
+\hline
+3 — § 1.2.2.1
+&
+\textit{« Comme les alentours sont tous secs »}
+&
+\textit{« Comme les alentours sont tout secs »}
+\\
+\hline
+10 — 2\textsuperscript{e} avant-dernier paragraphe
+&
+\textit{« certaines zones du Vakinankaratra »}
+&
+\textit{« certaines zones de ma région, le Vakinankaratra »}
+\\
+\hline
+15 — début du chapitre 2
+&
+Titre « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME » présent deux fois.
+&
+Conserver une seule occurrence du titre « CHAPITRE 2 — CONCEPTION ET IMPLÉMENTATION DU SYSTÈME ».
+\\
+\hline
+\end{tabularx}
+\normalsize
+
+\vfill
+\noindent\colorbox{JeryPale}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \textbf{\color{JeryOrange}Note :} ces corrections portent sur la formulation et la présentation du document. Elles ne modifient ni les résultats ni le contenu scientifique du travail.
+  }%
+}
+
+\end{document}
