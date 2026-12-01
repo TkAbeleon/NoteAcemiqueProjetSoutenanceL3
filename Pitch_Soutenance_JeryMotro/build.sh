@@ -35,7 +35,7 @@ compile_document() {
   echo "PDF généré : $ROOT_DIR/$document.pdf"
 }
 
-command_name="\${1:-pitch}"
+command_name="${1:-pitch}"
 case "$command_name" in
   pitch)
     compile_document main
